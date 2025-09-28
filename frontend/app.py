@@ -10,7 +10,7 @@ st.title("Novel Lounge")
 st.write("Welcome to Novel Lounge! This is where book reviews spark conversations")
 
 # Add a Book
-with st.expander("🆕 Add Book"):
+with st.expander("Add Book"):
     title = st.text_input("Book Title", key="add_title")
     author = st.text_input("Author", key="add_author")
     if st.button("Add Book", key="add_book_btn"):
@@ -24,7 +24,7 @@ with st.expander("🆕 Add Book"):
             st.warning("⚠️ Please enter both title and author")
 
 # Delete a Book
-with st.expander("🗑️ Delete a Book"):
+with st.expander("Delete a Book"):
     book_title_to_delete = st.text_input("Enter Book Title to Delete", key="delete_title")
     if st.button("Delete Book", key="delete_book_btn"):
         if book_title_to_delete:
@@ -50,7 +50,7 @@ else:
     st.info("No books yet.")
 
 # Add Review
-with st.expander("📝 Add Review"):
+with st.expander("Add Review"):
     if not book_titles:
         st.info("No books available. Add a book first!")
     else:
@@ -75,7 +75,7 @@ with st.expander("📝 Add Review"):
                 st.warning("⚠️ Please fill in all fields")
 
 # View Reviews
-with st.expander("📖 View Reviews"):
+with st.expander("View Reviews"):
     if not book_titles:
         st.info("No books available. Add a book first!")
     else:
